@@ -1,0 +1,15 @@
+#
+# ./doshrc
+#
+# When dosh is invoked, it first reads and executes commands from the global
+# user file ~/.dosh_profile, if that file exists. After reading that file, it
+# reads and executes commands from the current directory file ./doshrc, if that
+# file exists. The --no-doshprofile and --no-doshrc options may be used to
+# inhibit this behavior.
+#
+# This is run by dosh from the host
+
+DOSHELL=bash
+DOSH_DOCKERFILE=docker/Dockerfile
+DOSH_DOCKER_BUILD_EXTRA_OPTS+=(--network host)
+DOSH_DOCKER_RUN_EXTRA_OPTS+=(--network host)
