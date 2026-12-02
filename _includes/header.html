@@ -3,7 +3,7 @@
   <div class="wrapper">
     {%- assign default_paths = site.pages | map: "path" -%}
     {%- assign page_paths = site.header_pages | default: default_paths -%}
-    <a class="site-title" rel="author" href="{{ "/" | relative_url }}"><img src="{{ "/assets/images/uido.svg" | relative_url }}" alt="{{ site.title | escape }}" height="32" style="height: 32px; width: auto; vertical-align: middle;"></a>
+    <a class="site-title" rel="author" href="{{ "/" | relative_url }}"><picture><source srcset="{{ "/assets/images/uido-dark.svg" | relative_url }}" media="(prefers-color-scheme: dark)"><img src="{{ "/assets/images/uido.svg" | relative_url }}" alt="{{ site.title | escape }}" height="32" style="height: 32px; width: auto; vertical-align: middle;"></picture></a>
 
     {%- if page_paths -%}
       <nav class="site-nav">

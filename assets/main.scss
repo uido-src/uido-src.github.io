@@ -6,3 +6,128 @@
 $brand-color: #2FAE9A;
 
 @import "minima";
+
+// Dark mode, following the system setting. Minima 2.5 has none, so this
+// overrides each color the theme sets.
+$dark-text-color:       #e6e6e6;
+$dark-background-color: #181818;
+$dark-grey-color:       #9a9a9a;
+$dark-grey-color-light: #333;
+$dark-grey-color-dark:  #c8c8c8;
+
+:root {
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    color: $dark-text-color;
+    background-color: $dark-background-color;
+  }
+
+  a:visited {
+    color: lighten($brand-color, 15%);
+  }
+
+  a:hover {
+    color: $dark-text-color;
+  }
+
+  blockquote {
+    color: $dark-grey-color;
+    border-left-color: $dark-grey-color-light;
+  }
+
+  pre,
+  code {
+    border-color: $dark-grey-color-light;
+    background-color: #222;
+  }
+
+  .svg-icon {
+    fill: $dark-grey-color;
+  }
+
+  table {
+    color: $dark-text-color;
+    border-color: $dark-grey-color-light;
+
+    tr:nth-child(even) {
+      background-color: #202020;
+    }
+
+    th {
+      background-color: #262626;
+      border-color: $dark-grey-color-light;
+    }
+
+    td {
+      border-color: $dark-grey-color-light;
+    }
+  }
+
+  .site-header {
+    border-top-color: $dark-grey-color-dark;
+    border-bottom-color: $dark-grey-color-light;
+  }
+
+  .site-title,
+  .site-title:visited {
+    color: $dark-grey-color-dark;
+  }
+
+  .site-nav {
+    .page-link {
+      color: $dark-text-color;
+    }
+
+    .menu-icon > svg path {
+      fill: $dark-grey-color-dark;
+    }
+
+    @include media-query($on-palm) {
+      background-color: $dark-background-color;
+      border-color: $dark-grey-color-light;
+    }
+  }
+
+  .site-footer {
+    border-top-color: $dark-grey-color-light;
+  }
+
+  .footer-col-wrapper,
+  .post-meta {
+    color: $dark-grey-color;
+  }
+
+  // Code: lighten the token colors that are too dark to read on the
+  // dark background.
+  .highlight {
+    background: #222;
+
+    .highlighter-rouge & {
+      background: #222;
+    }
+
+    .c, .cm, .c1 { color: #8a8a7a; }
+    .cp, .cs, .gh, .bp { color: #8a8a8a; }
+    .err { color: #ff9a9a; background-color: #4a2020; }
+    .gd { color: #e6e6e6; background-color: #4a2020; }
+    .gd .x { color: #e6e6e6; background-color: #6a2a2a; }
+    .gi { color: #e6e6e6; background-color: #1f3d22; }
+    .gi .x { color: #e6e6e6; background-color: #2a5a2e; }
+    .gr, .gt { color: #ff7070; }
+    .gp, .nn { color: #b0b0b0; }
+    .kt, .nc { color: #8fa0d8; }
+    .m, .mf, .mh, .mi, .mo, .il { color: #4fd0d0; }
+    .s, .sb, .sc, .sd, .s2, .se, .sh, .si, .sx, .s1 { color: #f08080; }
+    .na, .no, .nv, .vc, .vg, .vi { color: #40c0c0; }
+    .nb { color: #4fb8e8; }
+    .ni { color: #d08ad0; }
+    .ne, .nf { color: #f07070; }
+    .nt { color: #8fa0f0; }
+    .sr { color: #5fd070; }
+    .ss { color: #e070b0; }
+    .w { color: #666; }
+  }
+}
