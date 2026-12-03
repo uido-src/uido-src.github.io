@@ -131,3 +131,19 @@ $dark-grey-color-dark:  #c8c8c8;
     .w { color: #666; }
   }
 }
+
+// Highlighted words, as on the dosh website
+mark {
+  padding: 0 .15em;
+  border-radius: .2em;
+  background-color: mix($brand-color, #fff, 25%);
+  color: darken($brand-color, 20%);
+  font-weight: 600;
+}
+
+@media (prefers-color-scheme: dark) {
+  mark {
+    background-color: darken($brand-color, 22%);
+    color: lighten($brand-color, 30%);
+  }
+}
