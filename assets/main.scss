@@ -147,3 +147,16 @@ mark {
     color: lighten($brand-color, 30%);
   }
 }
+
+// Pages named after a command, such as whoami, look like a shell prompt,
+// in the navigation and in their title.
+.site-nav .page-link--command,
+.post-title--command {
+  font-family: Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+
+  &::before {
+    content: ">_ ";
+    color: $brand-color;
+    font-weight: bold;
+  }
+}

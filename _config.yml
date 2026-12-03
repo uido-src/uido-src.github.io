@@ -31,6 +31,7 @@ linkedin_username: gaël-portay-80399360
 theme: minima
 plugins:
   - jekyll-feed
+  - jekyll-redirect-from
 
 # Exclude from processing.
 # The following items will not be processed, by default.

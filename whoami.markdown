@@ -1,7 +1,9 @@
 ---
 layout: page
-title: About
-permalink: /about/
+title: whoami
+permalink: /whoami/
+redirect_from: /about/
+nav_style: command
 ---
 
 Hi, I am Gaël Portay. I have been doing <mark>embedded Linux</mark> for a living since 2010, and I currently work at [Rtone](https://www.rtone.fr).
